@@ -1,0 +1,165 @@
+@charset "UTF-8";
+/* CSS Document */
+
+
+header
+{
+    color:#002B44;
+    text-align:center;
+    padding:10px 20px;
+	font-family:"Comic Sans MS Bold";
+	font-size: 30px;
+}
+
+body
+{
+    background: #F1F0E6;
+    color:white;
+    line-height:1.6; 
+	font-family:"Comic Sans MS Bold";
+}
+	
+table{
+	padding:10px 20px;
+	width: 100%;
+}
+	
+h1{ /*Überschriften*/
+    font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro",sans-serif;
+    margin-bottom: 15px;
+    font-size: 35px;
+	text-align:center;
+	background:#3BB9A4;
+	color:#002B44;
+	}	
+h2{ /*Kategorien*/
+    font-style: normal;
+    font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro",sans-serif;
+    color: #F1F0E6;
+    font-size: 40px;
+    text-align: center;
+}
+
+nav{
+    background:#002B44;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:500px;
+    margin:60px auto;
+    padding:0 20px;
+	background: #13A29C;
+	display:grid;
+	grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    
+}
+
+article{
+
+    margin:60px auto;
+    padding:0 20px;
+	background:#002B44;
+	text-align: left;
+	display:grid;
+
+}
+
+aside{
+	text-align: center;
+	color:teal;
+	font-size: 40px;
+}
+
+	
+footer{
+    background-color: dimgray;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+.nav 
+{
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  font-family:"Comic Sans MS Bold";
+}
+
+/* Menü */
+.menu {
+  list-style: none;
+  padding: 15px;
+  margin: 10px 0 0 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: none;
+}
+
+.cards{
+    display:grid;
+	grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#002B44;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    transition:.3s;
+	color: white;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+
+.benefits,
+.legal,.kontakt,.adhs{
+    background:#002B44;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+	text-align: center;
+}
+
+.benefits ul{
+    padding-left:20px;
+    margin-top:20px;
+}
+
+.impressum{
+	text-align: center;
+	font-family: "Comic Sans MS Bold";
+	color:white;
+}
+
